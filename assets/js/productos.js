@@ -14,7 +14,7 @@ window.PRODUCTOS_ESCANDALO = [
   "alt": "Vestido Shakira negro de manga corta con cuello blanco",
   "activo": true,
   "etiqueta": "Nuevo",
-  "foto1": "assets/img/products/esc-27-01",
+  "foto1": "assets/img/products/esc-27-01-pose",
   "foto2": "assets/img/products/esc-27-02",
   "foto3": "assets/img/products/esc-27-03",
   "portada": "assets/img/products/esc-27-02"
@@ -37,7 +37,7 @@ window.PRODUCTOS_ESCANDALO = [
   "alt": "Shorts Pluma negro en bengalina con borde de pluma",
   "activo": true,
   "etiqueta": "Nuevo",
-  "foto1": "assets/img/products/esc-28-01",
+  "foto1": "assets/img/products/esc-28-01-pose",
   "foto2": "assets/img/products/esc-28-02",
   "foto3": "assets/img/products/esc-28-03",
   "portada": "assets/img/products/esc-28-02"
@@ -58,7 +58,7 @@ window.PRODUCTOS_ESCANDALO = [
     "alt": "Conjunto Erika azul claro: top bandana y pantalón amplio",
     "etiqueta": "Nuevo",
     "activo": true,
-    "foto1": "assets/img/products/esc-25-01-lisa",
+    "foto1": "assets/img/products/esc-25-01-pose",
     "foto2": "assets/img/products/esc-25-02-lisa",
     "portada": "assets/img/products/esc-25-02-lisa",
     "foto3": "assets/img/products/esc-25-03-lisa"
@@ -82,7 +82,7 @@ window.PRODUCTOS_ESCANDALO = [
     "alt": "Set Devora rojo: corsé de encaje y minifalda fruncida",
     "etiqueta": "Nuevo",
     "activo": true,
-    "foto1": "assets/img/products/esc-26-01",
+    "foto1": "assets/img/products/esc-26-01-pose",
     "foto2": "assets/img/products/esc-26-02",
     "portada": "assets/img/products/esc-26-02",
     "foto3": "assets/img/products/esc-26-03"
