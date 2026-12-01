@@ -1,5 +1,50 @@
 window.PRODUCTOS_ESCANDALO = [
   {
+    "codigo": "ESC-25",
+    "nombre": "Conjunto Erika",
+    "linea": "pantalon",
+    "lineaNombre": "Sets de pantalón",
+    "detalle": "Top bandana + pantalón en bengalina",
+    "descripcion": "Dos piezas en bengalina de apariencia denim: top strapless con punta frontal y amarre en la espalda, y pantalón de bota amplia con cintura elástica y cordón. Foto en azul claro; disponible en claro y oscuro.",
+    "colores": [
+      "Azul claro",
+      "Azul oscuro"
+    ],
+    "precio": 89900,
+    "tallaUnica": true,
+    "alt": "Conjunto Erika azul claro: top bandana y pantalón amplio",
+    "etiqueta": "Nuevo",
+    "activo": true,
+    "foto1": "assets/img/products/esc-25-01",
+    "foto2": "assets/img/products/esc-25-02",
+    "portada": "assets/img/products/esc-25-02",
+    "foto3": "assets/img/products/esc-25-03"
+  },
+  {
+    "codigo": "ESC-26",
+    "nombre": "Set Devora",
+    "linea": "sexys",
+    "lineaNombre": "Lencería",
+    "detalle": "Corsé de encaje + minifalda fruncida",
+    "descripcion": "Set de dos piezas con corsé strapless de escote corazón, copas opacas y cuerpo de encaje, acompañado de minifalda fruncida con cordones y volante. Foto en rojo.",
+    "colores": [
+      "Negro",
+      "Blanco",
+      "Rojo",
+      "Amarillo",
+      "Chocolate"
+    ],
+    "precio": 99900,
+    "tallaUnica": true,
+    "alt": "Set Devora rojo: corsé de encaje y minifalda fruncida",
+    "etiqueta": "Nuevo",
+    "activo": true,
+    "foto1": "assets/img/products/esc-26-01",
+    "foto2": "assets/img/products/esc-26-02",
+    "portada": "assets/img/products/esc-26-02",
+    "foto3": "assets/img/products/esc-26-03"
+  },
+  {
     codigo: "ESC-21",
     nombre: "Conjunto Karla",
     linea: "sexys",
