@@ -15,10 +15,10 @@ window.PRODUCTOS_ESCANDALO = [
     "alt": "Conjunto Erika azul claro: top bandana y pantalón amplio",
     "etiqueta": "Nuevo",
     "activo": true,
-    "foto1": "assets/img/products/esc-25-01",
-    "foto2": "assets/img/products/esc-25-02",
-    "portada": "assets/img/products/esc-25-02",
-    "foto3": "assets/img/products/esc-25-03"
+    "foto1": "assets/img/products/esc-25-01-lisa",
+    "foto2": "assets/img/products/esc-25-02-lisa",
+    "portada": "assets/img/products/esc-25-02-lisa",
+    "foto3": "assets/img/products/esc-25-03-lisa"
   },
   {
     "codigo": "ESC-26",
