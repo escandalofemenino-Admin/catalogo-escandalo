@@ -1,4 +1,47 @@
 window.PRODUCTOS_ESCANDALO = [
+{
+  "codigo": "ESC-27",
+  "nombre": "Vestido Shakira",
+  "linea": "vestidos",
+  "lineaNombre": "Vestidos",
+  "detalle": "Vestido corto en rib",
+  "descripcion": "Vestido corto negro de manga corta, silueta ajustada y cuello camisero blanco en contraste. Tela rib y talla única.",
+  "colores": [
+    "Negro"
+  ],
+  "precio": 69900,
+  "tallaUnica": true,
+  "alt": "Vestido Shakira negro de manga corta con cuello blanco",
+  "activo": true,
+  "etiqueta": "Nuevo",
+  "foto1": "assets/img/products/esc-27-01",
+  "foto2": "assets/img/products/esc-27-02",
+  "foto3": "assets/img/products/esc-27-03",
+  "portada": "assets/img/products/esc-27-02"
+},
+{
+  "codigo": "ESC-28",
+  "nombre": "Shorts Pluma",
+  "linea": "sueltas",
+  "lineaNombre": "Prendas sueltas",
+  "detalle": "Short en bengalina con borde de pluma",
+  "descripcion": "Short negro en bengalina con borde de pluma en ambas piernas. Disponible en tallas 6 y 8. Incluye únicamente el short; la blusa y los accesorios de la foto no están incluidos.",
+  "colores": [
+    "Negro"
+  ],
+  "precio": 49900,
+  "tallas": [
+    "6",
+    "8"
+  ],
+  "alt": "Shorts Pluma negro en bengalina con borde de pluma",
+  "activo": true,
+  "etiqueta": "Nuevo",
+  "foto1": "assets/img/products/esc-28-01",
+  "foto2": "assets/img/products/esc-28-02",
+  "foto3": "assets/img/products/esc-28-03",
+  "portada": "assets/img/products/esc-28-02"
+},
   {
     "codigo": "ESC-25",
     "nombre": "Conjunto Erika",

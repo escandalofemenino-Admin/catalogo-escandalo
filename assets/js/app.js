@@ -479,13 +479,14 @@
   }
 
   function productSizes(product) {
+    if (product.tallas?.length) return product.tallas.map(String);
     if (product.tallaUnica) return [product.tallaNota ? `Única ${product.tallaNota}` : "Única"];
     return ["S", "M", "L"];
   }
 
   function sizeLabel(product) {
     if (product.tallaUnica) return product.tallaNota ? `Talla única · ajusta ${product.tallaNota}` : "Talla única";
-    return "Tallas S · M · L";
+    return `Tallas ${productSizes(product).join(" · ")}`;
   }
 
   function sizePicker(product, name = "product-size", compact = false) {
@@ -537,7 +538,9 @@
     content.innerHTML = `
       <div class="dialog-layout">
         <div class="dialog-gallery">
-          ${picture(product.foto1, product.alt, "dialog-image", "eager")}
+          <div class="gallery-track" tabindex="0" role="group" aria-label="Fotos del producto. Desliza o usa las flechas para cambiar.">
+            ${images.map((path) => picture(path, path === product.foto3 ? `${product.nombre}: detalle de tela y costuras` : path === product.foto1 ? product.alt : `${product.nombre}, vista de producto`, "dialog-image", "eager")).join("")}
+          </div>
           <p class="gallery-note" data-gallery-note hidden>Detalle de referencia</p>
           <div class="gallery-nav" ${images.length < 2 ? "hidden" : ""}>
             <button type="button" data-gallery="prev" aria-label="Foto anterior">←</button>
@@ -577,23 +580,41 @@
       </div>`;
 
     let imageIndex = 0;
-    const image = $(".dialog-image", content);
-    const sourceElement = $(".dialog-gallery source", content);
+    let targetIndex = 0;
+    const gallery = $(".dialog-gallery", content);
+    const track = $(".gallery-track", content);
+    const slides = $$(".gallery-track > picture", content);
     const count = $("[data-gallery-count]", content);
     const note = $("[data-gallery-note]", content);
-    const showImage = (index) => {
-      imageIndex = (index + images.length) % images.length;
-      image.classList.remove("is-zoomed");
-      image.src = `${images[imageIndex]}.jpg`;
-      sourceElement.srcset = `${images[imageIndex]}.webp`;
-      image.alt = images[imageIndex] === product.foto3 ? `${product.nombre}: detalle de tela y costuras` : imageIndex === 0 ? product.alt : `${product.alt}, vista de producto`;
+    const syncGallery = () => {
+      imageIndex = Math.max(0, Math.min(images.length - 1, Math.round(track.scrollLeft / track.clientWidth)));
       count.textContent = `${imageIndex + 1} / ${images.length}`;
-      if (note) note.hidden = images[imageIndex] !== product.foto3;
+      note.hidden = images[imageIndex] !== product.foto3;
+      slides.forEach((slide, index) => slide.setAttribute("aria-hidden", String(index !== imageIndex)));
     };
+    const showImage = (index) => {
+      targetIndex = (index + images.length) % images.length;
+      $$(".is-zoomed", track).forEach((image) => image.classList.remove("is-zoomed"));
+      track.scrollTo({ left: targetIndex * track.clientWidth, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" });
+    };
+    track.addEventListener("scroll", syncGallery, { passive: true });
+    track.addEventListener("scrollend", () => { targetIndex = imageIndex; });
+    track.addEventListener("pointerdown", () => { targetIndex = imageIndex; });
     $$('[data-gallery]', content).forEach((button) => {
-      button.addEventListener("click", () => showImage(imageIndex + (button.dataset.gallery === "next" ? 1 : -1)));
+      button.addEventListener("click", () => showImage(targetIndex + (button.dataset.gallery === "next" ? 1 : -1)));
     });
-    image.addEventListener("click", () => image.classList.toggle("is-zoomed"));
+    gallery.addEventListener("keydown", (event) => {
+      if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+      event.preventDefault();
+      showImage(targetIndex + (event.key === "ArrowRight" ? 1 : -1));
+    });
+    $$(".dialog-image", track).forEach((image) => {
+      image.draggable = false;
+      image.decoding = "async";
+      image.addEventListener("click", () => image.classList.toggle("is-zoomed"));
+    });
+    slides.forEach((slide, index) => slide.setAttribute("aria-hidden", String(index !== 0)));
+
     $('[data-dialog-buy]', content).addEventListener("click", () => {
       const selected = $('input[name="product-size"]:checked', content);
       const error = $(".size-error", content);

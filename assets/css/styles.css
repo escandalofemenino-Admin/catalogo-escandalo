@@ -3181,3 +3181,32 @@ body.has-brand-intro {
   font-weight: 600;
 }
 .gallery-note[hidden] { display: none; }
+
+/* Native sliding gallery: keeps loaded images in place while navigating. */
+.gallery-track {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+}
+.gallery-track::-webkit-scrollbar { display: none; }
+.gallery-track > picture {
+  display: block;
+  flex: 0 0 100%;
+  min-width: 0;
+  overflow: hidden;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+.gallery-track img { display: block; user-select: none; }
+.gallery-track:focus-visible { outline: 3px solid var(--wine); outline-offset: -3px; }
+.gallery-nav { z-index: 2; }
+.gallery-nav button { border-radius: 50%; box-shadow: 0 2px 10px #0002; }
+.gallery-count { border-radius: 24px; }
+@media (prefers-reduced-motion: reduce) {
+  .dialog-gallery img { transition: none; }
+}
