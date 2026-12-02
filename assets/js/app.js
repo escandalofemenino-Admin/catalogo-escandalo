@@ -696,53 +696,6 @@
     showToast.timeout = setTimeout(() => toast.classList.remove("is-visible"), 2800);
   }
 
-  function setupCatalogLead() {
-    const lead = $("#heroLead");
-    const registeredMeta = $("#heroRegisteredMeta");
-    if (!lead) return;
-    if (safeGet(STORAGE.registered, false)) {
-      lead.hidden = true;
-      if (registeredMeta) registeredMeta.hidden = false;
-      return;
-    }
-    lead.hidden = false;
-    if (registeredMeta) registeredMeta.hidden = true;
-
-    const form = $("#catalogLeadForm");
-    const phone = $("#catalogPhone");
-    const consent = $("#catalogConsent");
-    const error = $("#catalogLeadError");
-    const formatPhone = (value) => {
-      const d = normalizePhone(value);
-      return [d.slice(0, 3), d.slice(3, 6), d.slice(6, 10)].filter(Boolean).join(" ");
-    };
-    phone.addEventListener("input", () => {
-      phone.value = formatPhone(phone.value);
-      error.textContent = "";
-      form.classList.toggle("is-valid", validPhone(phone.value));
-    });
-    consent.addEventListener("change", () => { error.textContent = ""; });
-    form.addEventListener("submit", async (event) => {
-      event.preventDefault();
-      if (!validPhone(phone.value)) {
-        error.textContent = "Revisa tu número: son 10 dígitos y empieza por 3.";
-        phone.focus();
-        return;
-      }
-      if (!consent.checked) {
-        error.textContent = "Marca la casilla para poder escribirte.";
-        return;
-      }
-      form.classList.add("is-sending");
-      await saveLead(normalizePhone(phone.value));
-      form.hidden = true;
-      const done = $(".vip2-done", lead);
-      if (done) done.hidden = false;
-      lead.classList.add("is-done");
-      showToast("Ya estás en la lista. Bienvenida a Escándalo 💋");
-    });
-  }
-
   function observeReveals() {
     const items = $$(".reveal:not(.is-visible)");
     if (!("IntersectionObserver" in window)) {
@@ -891,7 +844,7 @@
 
   function setupKissMotion() {
     document.addEventListener("pointerdown", (event) => {
-      const button = event.target.closest(".card-cta, .order-button--dialog, .vip2-submit");
+      const button = event.target.closest(".card-cta, .order-button--dialog");
       if (!button) return;
       button.classList.remove("is-kissing");
       void button.offsetWidth;
@@ -921,7 +874,6 @@
       requestAnimationFrame(() => setTimeout(() => {
         setupCatalog();
         setupDialog();
-        setupCatalogLead();
         loadDuo();
         renderDuo();
         observeReveals();
