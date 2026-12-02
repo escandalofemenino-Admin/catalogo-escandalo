@@ -3169,3 +3169,35 @@ body.has-duo .floating-whatsapp, body.has-duo [data-whatsapp="button"] { bottom:
 @media (max-width: 760px) {
   .catalog-rebuild .vibra-band .vibra-band-tagline { font-size: min(7.7vw, 36px); }
 }
+
+/* v4.3 · encuadre en celular: nada se sale de la pantalla (2 dic 2026) */
+.catalog-rebuild .catalog-hero-title.vibra-band { grid-template-columns: minmax(0, auto) minmax(0, 1fr); }
+.catalog-rebuild .vibra-band-copy,
+.catalog-rebuild .vibra-offer,
+.catalog-rebuild .vibra-stats,
+.catalog-rebuild .vibra-cta { min-width: 0; max-width: 100%; }
+.catalog-rebuild .vibra-cta-text { min-width: 0; }
+.catalog-rebuild .vibra-cta-text strong,
+.catalog-rebuild .vibra-cta-text small { overflow-wrap: anywhere; }
+@media (max-width: 760px) {
+  .catalog-rebuild .catalog-hero-title.vibra-band { grid-template-columns: minmax(0, 1fr); }
+  .catalog-rebuild .vibra-band .hero-brand-title { width: min(100%, 440px); }
+  .catalog-rebuild .vibra-band-copy { width: 100%; justify-self: stretch; }
+  .catalog-rebuild .vibra-band .vibra-band-tagline { font-size: min(5.9vw, 30px); }
+  .catalog-rebuild .vibra-band-tagline em { font-size: 1.22em; }
+  .catalog-rebuild .vibra-stat { gap: 8px; padding: 10px 4px; }
+  .catalog-rebuild .vibra-stat + .vibra-stat { padding-left: 12px; }
+  .catalog-rebuild .vibra-stat b { font-size: 32px; }
+  .catalog-rebuild .vibra-stat span { font-size: 9.5px; letter-spacing: .06em; }
+  .catalog-rebuild .vibra-cta { gap: 10px; padding: 8px; }
+  .catalog-rebuild .vibra-cta-badge { width: 50px; height: 50px; font-size: 14px; }
+  .catalog-rebuild .vibra-cta-text strong { font-size: 19px; }
+  .catalog-rebuild .vibra-cta-text small { font-size: 10px; }
+  .catalog-rebuild .vibra-cta-arrow { width: 38px; height: 38px; }
+}
+@media (max-width: 340px) {
+  .catalog-rebuild .catalog-hero-meta { font-size: 7.5px; letter-spacing: .1em; }
+  .catalog-rebuild .vibra-cta-text strong { font-size: 16px; }
+  .catalog-rebuild .vibra-cta-text small { font-size: 9px; }
+  .catalog-rebuild .vibra-cta-badge { width: 44px; height: 44px; font-size: 12px; }
+}
