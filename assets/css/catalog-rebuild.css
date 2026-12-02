@@ -2945,3 +2945,227 @@ body.has-duo .floating-whatsapp, body.has-duo [data-whatsapp="button"] { bottom:
 @media (prefers-reduced-motion: reduce) {
   .catalog-rebuild .card-duo.is-popping { animation: none; }
 }
+
+/* ===== v4 · banda VIBRA ALTO protagonista, sin tira de fotos (2 dic 2026) ===== */
+.catalog-rebuild .catalog-hero {
+  grid-template-rows: 34px auto;
+  min-height: 0;
+  padding-bottom: 0;
+}
+
+.catalog-rebuild .catalog-hero-title.vibra-band {
+  column-gap: clamp(24px, 5vw, 80px);
+  padding: clamp(28px, 4vw, 48px) calc(1vw + 22px) 0;
+  border: 0;
+  color: var(--esc-cream);
+  background:
+    radial-gradient(60% 90% at 22% 45%, rgba(245, 143, 191, .42), transparent 62%),
+    radial-gradient(55% 80% at 100% 0%, rgba(249, 181, 211, .16), transparent 60%),
+    linear-gradient(160deg, #6e1230 0%, #41091c 62%, #2a0512 100%);
+}
+
+.catalog-rebuild .vibra-band::before {
+  background-size: 180px auto;
+  opacity: .09;
+  filter: invert(1);
+}
+
+.catalog-rebuild .vibra-band .hero-brand-title {
+  width: clamp(300px, 44vw, 680px);
+  margin: 0 0 clamp(22px, 3vw, 40px);
+  overflow: visible;
+}
+
+.catalog-rebuild .vibra-band .hero-brand-title img {
+  filter: drop-shadow(0 10px 28px rgba(245, 143, 191, .45)) drop-shadow(0 2px 0 rgba(0, 0, 0, .35));
+  animation: vibra-pop .9s cubic-bezier(.2, 1.4, .4, 1) .25s both;
+}
+
+@keyframes vibra-pop {
+  from { opacity: 0; transform: rotate(-7deg) scale(.82); }
+  to { opacity: 1; transform: rotate(-2deg) scale(1); }
+}
+
+.catalog-rebuild .vibra-band-copy { margin-bottom: clamp(22px, 3vw, 40px); gap: 14px; }
+
+.catalog-rebuild .vibra-band .vibra-band-tagline {
+  color: var(--esc-cream);
+  font-size: clamp(28px, 3.4vw, 54px);
+  line-height: 1;
+}
+
+.catalog-rebuild .vibra-band-tagline em { color: var(--esc-pink); }
+
+.catalog-rebuild .vibra-band-chips li {
+  background: rgba(255, 255, 255, .08);
+  box-shadow: inset 0 0 0 1px rgba(249, 181, 211, .45);
+  color: var(--esc-cream);
+}
+
+.catalog-rebuild .vibra-band-chips li:first-child b { color: var(--esc-pink); }
+.catalog-rebuild .chip-icon { color: var(--esc-pink); }
+
+.catalog-rebuild .vibra-band-chips li.is-hot {
+  background: var(--esc-pink);
+  box-shadow: 0 10px 26px rgba(245, 143, 191, .35);
+  color: var(--esc-wine-dark);
+}
+
+.catalog-rebuild .vibra-band-chips li.is-hot:hover { box-shadow: 0 14px 30px rgba(245, 143, 191, .5); }
+.catalog-rebuild .vibra-band-chips li.is-hot .chip-badge { background: var(--esc-wine-dark); color: var(--esc-pink); }
+.catalog-rebuild .vibra-band-chips li.is-hot .chip-arrow { background: rgba(65, 9, 28, .14); }
+.catalog-rebuild .vibra-band-chips a:focus-visible { outline-color: var(--esc-cream); }
+
+.catalog-rebuild .vibra-ticker {
+  background: var(--esc-pink);
+  color: var(--esc-wine-dark);
+}
+
+.catalog-rebuild .vibra-ticker-track { padding: 11px 0; }
+.catalog-rebuild .vibra-ticker i { color: var(--esc-wine); }
+
+@media (prefers-reduced-motion: reduce) {
+  .catalog-rebuild .vibra-band .hero-brand-title img { animation: none; }
+}
+
+@media (max-width: 760px) {
+  .catalog-rebuild .catalog-hero { grid-template-rows: 28px auto; }
+  .catalog-rebuild .catalog-hero-title.vibra-band { padding: 34px 16px 0; }
+  .catalog-rebuild .vibra-band .hero-brand-title { width: min(92vw, 440px); margin-bottom: 14px; }
+  .catalog-rebuild .vibra-band-copy { margin-bottom: 26px; gap: 14px; }
+  .catalog-rebuild .vibra-band .vibra-band-tagline { font-size: 30px; }
+  .catalog-rebuild .vibra-ticker { margin-inline: -16px; }
+}
+
+/* ===== v4.1 · frase + oferta de la banda VIBRA ALTO (2 dic 2026) ===== */
+.catalog-rebuild .vibra-band .vibra-band-tagline {
+  font-size: clamp(22px, 2.2vw, 34px);
+  line-height: .95;
+  letter-spacing: -.01em;
+}
+
+.catalog-rebuild .vibra-band-tagline em {
+  display: block;
+  margin-top: 2px;
+  color: var(--esc-pink);
+  font-size: 2.15em;
+  letter-spacing: -.02em;
+  text-shadow: 0 6px 30px rgba(245, 143, 191, .45);
+}
+
+.catalog-rebuild .vibra-offer {
+  display: grid;
+  gap: 12px;
+  width: min(100%, 460px);
+}
+
+.catalog-rebuild .vibra-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-block: 1px solid rgba(249, 181, 211, .3);
+}
+
+.catalog-rebuild .vibra-stat {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 6px;
+  color: var(--esc-cream);
+  text-decoration: none;
+}
+
+.catalog-rebuild .vibra-stat + .vibra-stat { border-left: 1px solid rgba(249, 181, 211, .3); padding-left: 16px; }
+
+.catalog-rebuild .vibra-stat b {
+  color: var(--esc-pink);
+  font-family: var(--esc-serif);
+  font-size: 40px;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.catalog-rebuild .vibra-stat-icon { display: grid; }
+.catalog-rebuild .vibra-stat-icon svg { width: 34px; height: 34px; }
+
+.catalog-rebuild .vibra-stat span {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .08em;
+  line-height: 1.25;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+.catalog-rebuild .vibra-cta {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 10px 10px 10px;
+  border-radius: 999px;
+  background: var(--esc-pink);
+  color: var(--esc-wine-dark);
+  text-decoration: none;
+  box-shadow: 0 14px 34px rgba(245, 143, 191, .38);
+  transition: transform .15s, box-shadow .2s;
+}
+
+.catalog-rebuild .vibra-cta:hover { transform: translateY(-2px); box-shadow: 0 18px 40px rgba(245, 143, 191, .5); }
+.catalog-rebuild .vibra-cta:focus-visible { outline: 3px solid var(--esc-cream); outline-offset: 4px; }
+
+.catalog-rebuild .vibra-cta-badge {
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--esc-wine-dark);
+  color: var(--esc-pink);
+  font-size: 17px;
+  font-weight: 900;
+  letter-spacing: -.02em;
+}
+
+.catalog-rebuild .vibra-cta-text { display: grid; gap: 3px; text-align: left; }
+.catalog-rebuild .vibra-cta-text strong { font-family: var(--esc-serif); font-size: 23px; font-weight: 400; line-height: 1; }
+.catalog-rebuild .vibra-cta-text small { font-size: 11px; font-weight: 700; letter-spacing: .02em; opacity: .85; }
+
+.catalog-rebuild .vibra-cta-arrow {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(65, 9, 28, .12);
+  font-size: 20px;
+  font-weight: 700;
+  transition: transform .2s;
+}
+
+.catalog-rebuild .vibra-cta:hover .vibra-cta-arrow { transform: translateX(3px); }
+
+@media (max-width: 760px) {
+  .catalog-rebuild .vibra-band .vibra-band-tagline { font-size: 24px; }
+  .catalog-rebuild .vibra-band-copy { gap: 18px; }
+  .catalog-rebuild .vibra-offer { width: 100%; }
+  .catalog-rebuild .vibra-stat b { font-size: 36px; }
+  .catalog-rebuild .vibra-stat-icon svg { width: 30px; height: 30px; }
+  .catalog-rebuild .vibra-stat span { font-size: 10px; }
+  .catalog-rebuild .vibra-cta-badge { width: 56px; height: 56px; font-size: 15px; }
+  .catalog-rebuild .vibra-cta-text strong { font-size: 21px; }
+}
+
+/* v4.2 · frase en una sola línea */
+.catalog-rebuild .vibra-band .vibra-band-tagline {
+  font-size: clamp(24px, 2.6vw, 42px);
+  line-height: 1.1;
+  white-space: nowrap;
+}
+.catalog-rebuild .vibra-band-tagline em {
+  display: inline;
+  margin-top: 0;
+  font-size: 1.3em;
+}
+@media (max-width: 760px) {
+  .catalog-rebuild .vibra-band .vibra-band-tagline { font-size: min(7.7vw, 36px); }
+}

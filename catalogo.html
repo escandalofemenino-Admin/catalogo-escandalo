@@ -24,7 +24,7 @@
     }
   </script>
   <link rel="stylesheet" href="assets/css/styles.css?v=20261201-galeria">
-  <link rel="stylesheet" href="assets/css/catalog-rebuild.css?v=20261127-pedido">
+  <link rel="stylesheet" href="assets/css/catalog-rebuild.css?v=20261202-vibra3">
   <link rel="stylesheet" href="assets/css/gafas-paisas.css?v=20261127">
 </head>
 <body class="catalog-page catalog-rebuild">
@@ -70,17 +70,21 @@
       <div class="catalog-hero-title vibra-band">
         <h1 id="hero-title" class="hero-brand-title">
           <span class="sr-only">Vibra Alto</span>
-          <img src="assets/img/vibra-alto-cut.webp" alt="" width="1848" height="392">
+          <img src="assets/img/vibra-alto-cut.webp?v=2" alt="" width="1848" height="392">
         </h1>
         <div class="vibra-band-copy">
           <p class="vibra-band-tagline">Vístete para que <em>te miren.</em></p>
-          <ul class="vibra-band-chips" aria-label="Lo que encuentras aquí">
-            <li><a href="#productos"><b>20</b> looks para elegir</a></li>
-            <li><span class="chip-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5v-9Zm0 0 9 4.5m0 0 9-4.5M12 12v9"/></svg>
-            </span>Envíos a toda Colombia</li>
-            <li class="is-hot"><a href="#productos"><span class="chip-badge">−10%</span>Desde 2 prendas<span class="chip-arrow" aria-hidden="true">→</span></a></li>
-          </ul>
+          <div class="vibra-offer">
+            <div class="vibra-stats">
+              <a class="vibra-stat" href="#productos"><b data-look-count>21</b><span>looks para<br>elegir</span></a>
+              <div class="vibra-stat"><b class="vibra-stat-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5v-9Zm0 0 9 4.5m0 0 9-4.5M12 12v9"/></svg></b><span>envíos a toda<br>Colombia</span></div>
+            </div>
+            <a class="vibra-cta" href="#productos">
+              <span class="vibra-cta-badge">−10%</span>
+              <span class="vibra-cta-text"><strong>Llévate 2 prendas</strong><small>y paga 10% menos en tu pedido</small></span>
+              <span class="vibra-cta-arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
         </div>
         <div class="vibra-ticker" aria-hidden="true">
           <div class="vibra-ticker-track">
@@ -88,47 +92,6 @@
             <span>Vibra alto</span><i>✦</i><span>Prohibido pasar desapercibida</span><i>✦</i><span>10% desde 2 prendas</span><i>✦</i><span>Envíos a toda Colombia</span><i>✦</i><span>Pide por WhatsApp</span><i>✦</i>
           </div>
         </div>
-      </div>
-      <div class="catalog-hero-gallery" aria-label="Looks de Escándalo Boutique">
-        <a class="hero-look" href="#productos" aria-label="Ver Conjunto Dary en el catálogo">
-          <picture>
-            <source srcset="assets/img/products/esc-11-01-card.webp" type="image/webp">
-            <img src="assets/img/products/esc-11-01-card.jpg" alt="Modelo con conjunto Dary color chocolate" width="480" height="600" fetchpriority="high">
-          </picture>
-          <span><b>01</b> Dary</span>
-        </a>
-        <a class="hero-look" href="#productos" aria-label="Ver Conjunto Pocahontas en el catálogo">
-          <picture>
-            <source srcset="assets/img/products/esc-24-01-card.webp" type="image/webp">
-            <img src="assets/img/products/esc-24-01-card.jpg" alt="Modelo con conjunto Pocahontas azul bebé" width="480" height="600" fetchpriority="high">
-          </picture>
-          <span><b>02</b> Pocahontas</span>
-        </a>
-        <a class="hero-look hero-look--focus" href="#productos" aria-label="Ver Conjunto María Clara en el catálogo">
-          <picture>
-            <source srcset="assets/img/products/esc-16-01-card.webp" type="image/webp">
-            <img src="assets/img/products/esc-16-01-card.jpg" alt="Modelo con conjunto María Clara rosado" width="480" height="600">
-          </picture>
-          <span><b>03</b> María Clara</span>
-        </a>
-        <a class="hero-look" href="#productos" aria-label="Ver Conjunto Melody en el catálogo">
-          <picture>
-            <source srcset="assets/img/products/esc-15-01-card.webp" type="image/webp">
-            <img src="assets/img/products/esc-15-01-card.jpg" alt="Modelo con conjunto Melody color vino" width="480" height="600">
-          </picture>
-          <span><b>04</b> Melody</span>
-        </a>
-        <a class="hero-look" href="#productos" aria-label="Ver Conjunto Ayari en el catálogo">
-          <picture>
-            <source srcset="assets/img/products/esc-14-01-card.webp" type="image/webp">
-            <img src="assets/img/products/esc-14-01-card.jpg" alt="Modelo con conjunto Ayari color camel" width="480" height="600">
-          </picture>
-          <span><b>05</b> Ayari</span>
-        </a>
-      </div>
-      <div class="catalog-hero-footer" id="heroRegisteredMeta">
-        <span>20 looks disponibles</span>
-        <a href="#productos">Elige tu Escándalo <span aria-hidden="true">↓</span></a>
       </div>
     </section>
 
@@ -203,8 +166,8 @@
           <button type="button" role="tab" id="tab-cambio" aria-controls="panel-cambio" aria-selected="false" data-trust-tab>Cambios</button>
         </div>
         <div class="tv3-panel" role="tabpanel" id="panel-talla" aria-labelledby="tab-talla">
-          <strong>Talla única. Revisa el ajuste de cada look.</strong>
-          <p>Consulta la talla y las notas de ajuste en la ficha de cada producto. Erika y Devora son talla única; confirma el ajuste con una asesora. ¿Dudas? Mándanos tus medidas y te ayudamos a elegir.</p>
+          <strong>Revisa la talla y el ajuste de cada look.</strong>
+          <p>Consulta la talla y las notas de ajuste en la ficha de cada producto. La mayoría de looks son talla única y ajustan S/M; algunas prendas, como el Shorts Pluma, vienen en tallas. ¿Dudas? Mándanos tus medidas y te ayudamos a elegir.</p>
         </div>
         <div class="tv3-panel" role="tabpanel" id="panel-envio" aria-labelledby="tab-envio" hidden>
           <strong>Enviamos a toda Colombia.</strong>
@@ -262,7 +225,13 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="assets/js/productos.js?v=20261202-aura-busito"></script>
+  <script src="assets/js/productos.js?v=20261202-sin-nuevo"></script>
+  <script>
+    (function () {
+      var total = (window.PRODUCTOS_ESCANDALO || []).filter(function (p) { return p.activo; }).length;
+      document.querySelectorAll("[data-look-count]").forEach(function (el) { el.textContent = total; });
+    })();
+  </script>
   <script src="assets/js/app.js?v=20261201-sin-vip"></script>
 </body>
 </html>

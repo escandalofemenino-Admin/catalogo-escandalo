@@ -1,5 +1,28 @@
 window.PRODUCTOS_ESCANDALO = [
 {
+  "codigo": "ESC-30",
+  "nombre": "Vestido Lizeth",
+  "linea": "vestidos",
+  "lineaNombre": "Vestidos",
+  "detalle": "Vestido corto con espalda abierta y falda con vuelo",
+  "descripcion": "Vestido de manga corta en supplex, con botones en el escote, abertura amplia en la espalda y falda con vuelo. Ribetes en contraste en las mangas y cerca del ruedo. Talla única.",
+  "colores": [
+    "Negro",
+    "Azul",
+    "Blanco",
+    "Rosado"
+  ],
+  "precio": 74900,
+  "tallaUnica": true,
+  "foto1": "assets/img/products/esc-30-01",
+  "foto2": "assets/img/products/esc-30-portada-rosa",
+  "portada": "assets/img/products/esc-30-portada-rosa",
+  "foto3": "assets/img/products/esc-30-03-textura",
+  "alt": "Modelo Escándalo con vestido Lizeth negro de falda con vuelo y ribetes blancos",
+  "etiqueta": "",
+  "activo": true
+},
+{
   "codigo": "ESC-27",
   "nombre": "Vestido Shakira",
   "linea": "vestidos",
@@ -13,7 +36,7 @@ window.PRODUCTOS_ESCANDALO = [
   "tallaUnica": true,
   "alt": "Vestido Shakira negro de manga corta con cuello blanco",
   "activo": true,
-  "etiqueta": "Nuevo",
+  "etiqueta": "",
   "foto1": "assets/img/products/esc-27-01-pose",
   "foto2": "assets/img/products/esc-27-portada-rosa",
   "foto3": "assets/img/products/esc-27-03",
@@ -36,7 +59,7 @@ window.PRODUCTOS_ESCANDALO = [
   ],
   "alt": "Shorts Pluma negro en bengalina con borde de pluma",
   "activo": true,
-  "etiqueta": "Nuevo",
+  "etiqueta": "",
   "foto1": "assets/img/products/esc-28-01-pose",
   "foto2": "assets/img/products/esc-28-portada-rosa",
   "foto3": "assets/img/products/esc-28-03",
@@ -56,7 +79,7 @@ window.PRODUCTOS_ESCANDALO = [
     "precio": 89900,
     "tallaUnica": true,
     "alt": "Conjunto Erika azul claro: top bandana y pantalón amplio",
-    "etiqueta": "Nuevo",
+    "etiqueta": "",
     "activo": true,
     "foto1": "assets/img/products/esc-25-01-pose",
     "foto2": "assets/img/products/esc-25-portada-rosa",
@@ -80,7 +103,7 @@ window.PRODUCTOS_ESCANDALO = [
     "precio": 99900,
     "tallaUnica": true,
     "alt": "Set Devora rojo: corsé de encaje y minifalda fruncida",
-    "etiqueta": "Nuevo",
+    "etiqueta": "",
     "activo": true,
     "foto1": "assets/img/products/esc-26-01-pose",
     "foto2": "assets/img/products/esc-26-portada-rosa",
@@ -341,7 +364,7 @@ window.PRODUCTOS_ESCANDALO = [
     "portada": "assets/img/products/esc-29-portada-rosa",
     "foto3": "assets/img/products/esc-29-03-textura",
     "alt": "Conjunto Aura negro con busito de manga larga y pantalón amplio",
-    "etiqueta": "Nuevo",
+    "etiqueta": "",
     "activo": true
   },
   {
