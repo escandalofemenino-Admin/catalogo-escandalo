@@ -324,6 +324,27 @@ window.PRODUCTOS_ESCANDALO = [
     activo: false
   },
   {
+    "codigo": "ESC-29",
+    "nombre": "Conjunto Aura con busito",
+    "linea": "athleisure",
+    "lineaNombre": "Sport Escándalo",
+    "detalle": "Busito de manga larga + pantalón con elásticos.",
+    "descripcion": "Busito crop negro de manga larga y escote amplio con pantalón de tiro alto y pierna recta amplia. Bandas elásticas ALO con ribetes blancos.",
+    "precio": 104900,
+    "tallaUnica": true,
+    "tallaNota": "S/M",
+    "colores": [
+      "Negro"
+    ],
+    "foto1": "assets/img/products/esc-29-01",
+    "foto2": "assets/img/products/esc-29-portada-rosa",
+    "portada": "assets/img/products/esc-29-portada-rosa",
+    "foto3": "assets/img/products/esc-29-03-textura",
+    "alt": "Conjunto Aura negro con busito de manga larga y pantalón amplio",
+    "etiqueta": "Nuevo",
+    "activo": true
+  },
+  {
     codigo: "ESC-11",
     nombre: "Conjunto Dary",
     linea: "pantalon",
