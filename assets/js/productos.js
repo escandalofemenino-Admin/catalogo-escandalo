@@ -181,7 +181,7 @@ window.PRODUCTOS_ESCANDALO = [
   },
   {
     codigo: "ESC-01",
-    nombre: "Tanga + Top Encaje",
+    nombre: "Conjunto Renata",
     linea: "sexys",
     lineaNombre: "Lencería",
     detalle: "Encaje que insinúa, actitud que se nota.",
@@ -197,7 +197,7 @@ window.PRODUCTOS_ESCANDALO = [
   },
   {
     codigo: "ESC-02",
-    nombre: "Tanga + Top con elásticos",
+    nombre: "Conjunto Kendra",
     linea: "sexys",
     lineaNombre: "Lencería",
     detalle: "Sin fotografía disponible",
@@ -212,7 +212,7 @@ window.PRODUCTOS_ESCANDALO = [
   },
   {
     codigo: "ESC-03",
-    nombre: "Tanga + Camisa",
+    nombre: "Conjunto Paloma",
     linea: "sexys",
     lineaNombre: "Lencería",
     detalle: "Comodidad ceñida con un punto atrevido.",
@@ -229,7 +229,7 @@ window.PRODUCTOS_ESCANDALO = [
   },
   {
     codigo: "ESC-04",
-    nombre: "Tanga + Camibuso",
+    nombre: "Conjunto Antonia",
     linea: "sexys",
     lineaNombre: "Lencería",
     detalle: "Manga larga, silueta corta y mucha actitud.",
@@ -246,7 +246,7 @@ window.PRODUCTOS_ESCANDALO = [
   },
   {
     codigo: "ESC-05",
-    nombre: "Sudadera + Camisa",
+    nombre: "Conjunto Dalia",
     linea: "athleisure",
     lineaNombre: "Sport Escándalo",
     detalle: "Sin fotografía disponible",
@@ -262,7 +262,7 @@ window.PRODUCTOS_ESCANDALO = [
   },
   {
     codigo: "ESC-06",
-    nombre: "Sudadera + Camibuso",
+    nombre: "Conjunto Celeste",
     linea: "athleisure",
     lineaNombre: "Sport Escándalo",
     detalle: "Un look relajado que nunca pasa desapercibido.",
