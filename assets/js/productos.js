@@ -17,7 +17,7 @@ window.PRODUCTOS_ESCANDALO = [
   "tallaUnica": true,
   "foto1": "assets/img/products/esc-31-01",
   "foto2": "assets/img/products/esc-31-portada-rosa",
-  "alt": "Modelo Escándalo con vestido Esmeralda verde botella de cuello alto y botones perlados",
+  "alt": "Modelo Escándalo con vestido Esmeralda chocolate de cuello alto y botones perlados",
   "etiqueta": "",
   "activo": true,
   "portada": "assets/img/products/esc-31-portada-rosa",
