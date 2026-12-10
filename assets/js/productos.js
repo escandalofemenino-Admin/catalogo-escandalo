@@ -15,11 +15,13 @@ window.PRODUCTOS_ESCANDALO = [
   ],
   "precio": 79900,
   "tallaUnica": true,
-  "foto1": null,
-  "foto2": null,
-  "alt": "Vestido Esmeralda corto de cuello alto con botones perlados",
+  "foto1": "assets/img/products/esc-31-01",
+  "foto2": "assets/img/products/esc-31-portada-rosa",
+  "alt": "Modelo Escándalo con vestido Esmeralda verde botella de cuello alto y botones perlados",
   "etiqueta": "",
-  "activo": false
+  "activo": true,
+  "portada": "assets/img/products/esc-31-portada-rosa",
+  "foto3": "assets/img/products/esc-31-03-textura"
 },
 {
   "codigo": "ESC-32",
@@ -37,11 +39,13 @@ window.PRODUCTOS_ESCANDALO = [
   ],
   "precio": 69900,
   "tallaUnica": true,
-  "foto1": null,
-  "foto2": null,
-  "alt": "Blusa Esmeralda tipo body de cuello alto con botones perlados",
+  "foto1": "assets/img/products/esc-32-01",
+  "foto2": "assets/img/products/esc-32-portada-rosa",
+  "alt": "Modelo Escándalo con body Blusa Esmeralda rosado claro; el jean no está incluido",
   "etiqueta": "",
-  "activo": false
+  "activo": true,
+  "portada": "assets/img/products/esc-32-portada-rosa",
+  "foto3": "assets/img/products/esc-32-03-textura"
 },
 {
   "codigo": "ESC-30",
