@@ -1,5 +1,49 @@
 window.PRODUCTOS_ESCANDALO = [
 {
+  "codigo": "ESC-31",
+  "nombre": "Vestido Esmeralda",
+  "linea": "vestidos",
+  "lineaNombre": "Vestidos",
+  "detalle": "Vestido corto cuello alto con botones perlados",
+  "descripcion": "Vestido corto ceñido en polilicra doble, cuello alto, manga corta y fila de botones perlados al frente. Talla única.",
+  "colores": [
+    "Chocolate",
+    "Blanco",
+    "Amarillo clarito",
+    "Rosado clarito",
+    "Verde botella"
+  ],
+  "precio": 79900,
+  "tallaUnica": true,
+  "foto1": null,
+  "foto2": null,
+  "alt": "Vestido Esmeralda corto de cuello alto con botones perlados",
+  "etiqueta": "",
+  "activo": false
+},
+{
+  "codigo": "ESC-32",
+  "nombre": "Blusa Esmeralda",
+  "linea": "sueltas",
+  "lineaNombre": "Prendas sueltas",
+  "detalle": "Body cuello alto con botones perlados",
+  "descripcion": "Body en polilicra doble, cuello alto, manga corta y fila de botones perlados al frente. Talla única. Incluye solo el body.",
+  "colores": [
+    "Chocolate",
+    "Blanco",
+    "Amarillo clarito",
+    "Rosado clarito",
+    "Verde botella"
+  ],
+  "precio": 69900,
+  "tallaUnica": true,
+  "foto1": null,
+  "foto2": null,
+  "alt": "Blusa Esmeralda tipo body de cuello alto con botones perlados",
+  "etiqueta": "",
+  "activo": false
+},
+{
   "codigo": "ESC-30",
   "nombre": "Vestido Lizeth",
   "linea": "vestidos",
