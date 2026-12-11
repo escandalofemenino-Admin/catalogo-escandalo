@@ -3203,54 +3203,50 @@ body.has-duo .floating-whatsapp, body.has-duo [data-whatsapp="button"] { bottom:
 }
 
 
-/* v4.4 · Domicilio gratis en Medellín en cada producto */
-.catalog-rebuild .free-ship-badge {
-  position: absolute;
-  left: 10px;
-  bottom: 10px;
-  z-index: 4;
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  max-width: calc(100% - 58px);
-  padding: 6px 10px 6px 8px;
-  border-radius: 999px;
-  color: #fff;
-  background: var(--esc-wine);
-  box-shadow: 0 4px 14px rgba(65, 9, 28, .35);
-  font-size: 10px;
-  font-weight: 800;
-  letter-spacing: .04em;
-  line-height: 1.1;
-  text-transform: uppercase;
-  pointer-events: none;
-}
-.catalog-rebuild .free-ship-badge svg { flex: none; width: 16px; height: 16px; color: var(--esc-pink); }
-.catalog-rebuild .free-ship-badge b { color: var(--esc-pink); font-weight: 800; }
+/* Domicilio: beneficio legible junto al precio, fotografía despejada. */
 .catalog-rebuild .free-ship-line {
-  margin: -2px 0 0;
-  color: var(--esc-wine);
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: .02em;
-}
-.catalog-rebuild .free-ship-line::before { content: "✓ "; color: var(--esc-pink); }
-.catalog-rebuild .dialog-free-ship {
   display: flex;
   align-items: center;
-  gap: 12px;
-  margin: 10px 0 14px;
-  padding: 12px 14px;
-  border-radius: 14px;
+  gap: 8px;
+  margin: 2px 0 4px;
+  padding: 8px 10px;
+  border-radius: 9px;
   color: var(--esc-wine);
-  background: var(--esc-pink-soft);
-  font-size: 13px;
+  background: #fce8f0;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0;
   line-height: 1.35;
 }
+.catalog-rebuild .free-ship-line > span:first-child {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #fff;
+  font-size: 13px;
+}
+.catalog-rebuild .product-card--v2 .card-actions { margin-top: auto; padding-top: 10px; }
+.catalog-rebuild .dialog-free-ship {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 12px 0 18px;
+  padding: 14px;
+  border: 1px solid #efcad9;
+  border-radius: 12px;
+  color: var(--esc-wine);
+  background: #fce8f0;
+  font-size: 12px;
+  line-height: 1.5;
+}
 .catalog-rebuild .dialog-free-ship svg { flex: none; width: 30px; height: 30px; padding: 6px; border-radius: 50%; color: #fff; background: var(--esc-wine); }
-.catalog-rebuild .dialog-free-ship strong { display: block; font-size: 14px; text-transform: uppercase; letter-spacing: .04em; }
+.catalog-rebuild .dialog-free-ship strong { display: block; margin-bottom: 3px; font-size: 14px; font-weight: 800; letter-spacing: 0; }
 @media (max-width: 640px) {
-  .catalog-rebuild .free-ship-badge { left: 6px; bottom: 6px; gap: 4px; padding: 5px 8px 5px 6px; font-size: 8px; letter-spacing: .02em; max-width: calc(100% - 44px); }
-  .catalog-rebuild .free-ship-badge svg { width: 13px; height: 13px; }
-  .catalog-rebuild .free-ship-line { font-size: 10px; }
+  .catalog-rebuild .filters { display: flex; flex-wrap: wrap; overflow: visible; gap: 8px; margin-inline: 0; padding: 12px 0; }
+  .catalog-rebuild .filter { flex: 1 1 calc(50% - 8px); justify-content: space-between; min-width: 0; padding-left: 12px; font-size: 11px; letter-spacing: 0; }
+  .catalog-rebuild .free-ship-line { gap: 6px; padding: 7px; font-size: 11px; }
+  .catalog-rebuild .free-ship-line > span:first-child { width: 18px; height: 18px; font-size: 12px; }
 }

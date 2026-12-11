@@ -24,7 +24,7 @@
     }
   </script>
   <link rel="stylesheet" href="assets/css/styles.css?v=20261201-galeria">
-  <link rel="stylesheet" href="assets/css/catalog-rebuild.css?v=20261211-domicilio">
+  <link rel="stylesheet" href="assets/css/catalog-rebuild.css?v=20261211-estetica">
   <link rel="stylesheet" href="assets/css/gafas-paisas.css?v=20261127">
 </head>
 <body class="catalog-page catalog-rebuild">
@@ -126,9 +126,9 @@
         <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">Todos los looks</button>
         <button class="filter" type="button" data-filter="pantalon" aria-pressed="false">Sets de pantalón</button>
         <button class="filter" type="button" data-filter="athleisure" aria-pressed="false">Sport Escándalo</button>
-        <button class="filter" type="button" data-filter="sexys" aria-pressed="false">Lencería</button>
         <button class="filter" type="button" data-filter="vestidos" aria-pressed="false">Vestidos</button>
         <button class="filter" type="button" data-filter="sueltas" aria-pressed="false">Prendas sueltas</button>
+        <button class="filter" type="button" data-filter="sexys" aria-pressed="false">Lencería</button>
       </div>
 
       <div class="product-grid" id="productGrid" aria-live="polite"></div>
@@ -171,7 +171,7 @@
         </div>
         <div class="tv3-panel" role="tabpanel" id="panel-envio" aria-labelledby="tab-envio" hidden>
           <strong>Domicilio gratis en Medellín.</strong>
-          <p>En Medellín el domicilio ya va incluido en el precio: no pagas nada más. Para el resto de Colombia enviamos por transportadora y te damos el valor exacto antes de confirmar el pedido.</p>
+          <p>Tu pedido llega sin costo de domicilio en Medellín. Para otras ciudades de Colombia, te confirmamos el valor del envío por WhatsApp antes de pagar.</p>
         </div>
         <div class="tv3-panel" role="tabpanel" id="panel-pago" aria-labelledby="tab-pago" hidden>
           <strong>Pagas cuando todo está claro.</strong>
@@ -225,13 +225,13 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="assets/js/productos.js?v=20261211-domicilio-gratis"></script>
+  <script src="assets/js/productos.js?v=20261211-chocolate-v2"></script>
   <script>
     (function () {
       var total = (window.PRODUCTOS_ESCANDALO || []).filter(function (p) { return p.activo; }).length;
       document.querySelectorAll("[data-look-count]").forEach(function (el) { el.textContent = total; });
     })();
   </script>
-  <script src="assets/js/app.js?v=20261211-domicilio-badge"></script>
+  <script src="assets/js/app.js?v=20261211-orden-estetica"></script>
 </body>
 </html>

@@ -20,10 +20,10 @@
   const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
   const source = new URLSearchParams(window.location.search).get("utm_source") || "directo";
   const campaign = new URLSearchParams(window.location.search).get("utm_campaign") || "";
-  const lineOrder = { pantalon: 0, athleisure: 1, sexys: 2, swim: 3 };
+  const lineOrder = { pantalon: 0, athleisure: 1, vestidos: 2, sueltas: 3, sexys: 4, swim: 5 };
   const productos = (window.PRODUCTOS_ESCANDALO || [])
     .filter((product) => product.activo)
-    .sort((a, b) => (a.precio ?? Infinity) - (b.precio ?? Infinity) || (lineOrder[a.linea] ?? 9) - (lineOrder[b.linea] ?? 9) || a.nombre.localeCompare(b.nombre, "es"));
+    .sort((a, b) => (lineOrder[a.linea] ?? 9) - (lineOrder[b.linea] ?? 9) || (a.precio ?? Infinity) - (b.precio ?? Infinity) || a.nombre.localeCompare(b.nombre, "es"));
 
   function money(value) {
     return value == null || Number.isNaN(value) ? "Precio por confirmar" : `$${new Intl.NumberFormat("es-CO").format(value)}`;
@@ -232,14 +232,13 @@
           ${cardPicture(product.portada || product.foto1, `${product.nombre}, vista de producto`, "product-image--primary")}
           ${cardPicture(product.foto3 || product.foto2, `${product.alt}, detalle de textura`, "product-image--secondary", true)}
           ${product.etiqueta ? `<span class="product-tag">${product.etiqueta}</span>` : ""}
-          <span class="free-ship-badge"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" d="M2 6h11v9H2zM13 9h4.5L21 12.5V15h-8M6 18.5a1.8 1.8 0 1 0 0-.01M17 18.5a1.8 1.8 0 1 0 0-.01"/></svg><span>Domicilio gratis <b>Medellín</b></span></span>
           <span class="image-hint" aria-hidden="true">＋</span>
         </button>
         <div class="product-info">
           <p class="product-line">${product.lineaNombre}</p>
           <h3>${product.nombre}</h3>
           <p class="product-price${priceClass}">${money(product.precio)}</p>
-          <p class="free-ship-line">Domicilio gratis en Medellín</p>
+          <p class="free-ship-line"><span aria-hidden="true">✓</span><span>Domicilio gratis<br>en Medellín</span></p>
           <p class="product-size-note">${sizeNote}</p>
           <div class="card-actions">
             <button class="card-cta" type="button" data-open="${product.codigo}">
@@ -554,7 +553,7 @@
           <p class="eyebrow eyebrow--wine">${product.codigo} · ${product.lineaNombre}</p>
           <h2 id="dialogTitle">${product.nombre}</h2>
           <p class="dialog-price">${money(product.precio)}</p>
-          <p class="dialog-free-ship"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" d="M2 6h11v9H2zM13 9h4.5L21 12.5V15h-8M6 18.5a1.8 1.8 0 1 0 0-.01M17 18.5a1.8 1.8 0 1 0 0-.01"/></svg><span><strong>Domicilio gratis en Medellín</strong>El precio ya incluye tu domicilio. No pagas nada más.</span></p>
+          <p class="dialog-free-ship"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" d="M2 6h11v9H2zM13 9h4.5L21 12.5V15h-8M6 18.5a1.8 1.8 0 1 0 0-.01M17 18.5a1.8 1.8 0 1 0 0-.01"/></svg><span><strong>Domicilio gratis en Medellín</strong>Sin costo de envío en Medellín. Otras ciudades: tarifa por confirmar.</span></p>
           <p class="dialog-description">${product.descripcion}</p>
           <ul class="dialog-detail-list">
             <li><span>Incluye</span><strong>${product.detalle.split(" · ")[0]}</strong></li>

@@ -15,13 +15,13 @@ window.PRODUCTOS_ESCANDALO = [
   ],
   "precio": 94900,
   "tallaUnica": true,
-  "foto1": "assets/img/products/esc-31-choc-01",
-  "foto2": "assets/img/products/esc-31-choc-portada-rosa",
+  "foto1": "assets/img/products/esc-31-chocolate-v2-01",
+  "foto2": "assets/img/products/esc-31-chocolate-v2-portada-rosa",
   "alt": "Modelo Escándalo con vestido Esmeralda chocolate de cuello alto y botones perlados",
   "etiqueta": "",
   "activo": true,
-  "portada": "assets/img/products/esc-31-choc-portada-rosa",
-  "foto3": "assets/img/products/esc-31-choc-03-textura"
+  "portada": "assets/img/products/esc-31-chocolate-v2-portada-rosa",
+  "foto3": "assets/img/products/esc-31-chocolate-v2-03-textura"
 },
 {
   "codigo": "ESC-32",
