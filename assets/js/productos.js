@@ -1,5 +1,23 @@
 window.PRODUCTOS_ESCANDALO = [
 {
+  "codigo": "ESC-33",
+  "nombre": "Vestido Kiara",
+  "linea": "vestidos",
+  "lineaNombre": "Vestidos",
+  "detalle": "Vestido corto manga larga con espalda abierta",
+  "descripcion": "Vestido corto ceñido de manga larga y cuello alto, con espalda abierta y franjas blancas en las mangas. Talla única.",
+  "colores": [
+    "Negro"
+  ],
+  "precio": 84900,
+  "tallaUnica": true,
+  "foto1": null,
+  "foto2": null,
+  "alt": "Vestido Kiara negro de manga larga con espalda abierta",
+  "etiqueta": "",
+  "activo": false
+},
+{
   "codigo": "ESC-31",
   "nombre": "Vestido Esmeralda",
   "linea": "vestidos",
