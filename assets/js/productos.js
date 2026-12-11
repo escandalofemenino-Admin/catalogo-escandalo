@@ -9,7 +9,7 @@ window.PRODUCTOS_ESCANDALO = [
   "colores": [
     "Negro"
   ],
-  "precio": 84900,
+  "precio": 85900,
   "tallaUnica": true,
   "foto1": "assets/img/products/esc-33-01",
   "foto2": "assets/img/products/esc-33-portada-rosa",
@@ -57,7 +57,7 @@ window.PRODUCTOS_ESCANDALO = [
     "Rosado clarito",
     "Verde botella"
   ],
-  "precio": 84900,
+  "precio": 85900,
   "tallaUnica": true,
   "foto1": "assets/img/products/esc-32-01",
   "foto2": "assets/img/products/esc-32-portada-rosa",
@@ -303,7 +303,7 @@ window.PRODUCTOS_ESCANDALO = [
     detalle: "Manga larga, silueta corta y mucha actitud.",
     descripcion: "Camibuso crop negro de manga larga y tanga a juego con bandas negras de contraste.",
     colores: ["Negro", "Rojo", "Blanco"],
-    precio: 89900,
+    precio: 99900,
     tallaUnica: true,
     foto1: "assets/img/products/esc-04-portada-rosa",
     foto2: "assets/img/products/esc-04-02",
@@ -421,7 +421,7 @@ window.PRODUCTOS_ESCANDALO = [
     "lineaNombre": "Sport Escándalo",
     "detalle": "Busito de manga larga + pantalón con elásticos.",
     "descripcion": "Busito crop negro de manga larga y escote amplio con pantalón de tiro alto y pierna recta amplia. Bandas elásticas ALO con ribetes blancos.",
-    "precio": 119900,
+    "precio": 123900,
     "tallaUnica": true,
     "tallaNota": "S/M",
     "colores": [
