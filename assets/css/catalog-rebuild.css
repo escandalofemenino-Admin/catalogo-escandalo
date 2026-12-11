@@ -3250,3 +3250,13 @@ body.has-duo .floating-whatsapp, body.has-duo [data-whatsapp="button"] { bottom:
   .catalog-rebuild .free-ship-line { gap: 6px; padding: 7px; font-size: 11px; }
   .catalog-rebuild .free-ship-line > span:first-child { width: 18px; height: 18px; font-size: 12px; }
 }
+
+/* v4.5 · Franja superior en celular: solo el mensaje de domicilio, legible */
+@media (max-width: 640px) {
+  .catalog-rebuild .catalog-hero-meta { justify-content: center; }
+  .catalog-rebuild .catalog-hero-meta span:first-child { display: none; }
+  .catalog-rebuild .catalog-hero-meta span:last-child { font-size: 9px; letter-spacing: .08em; text-align: center; white-space: nowrap; }
+}
+@media (max-width: 340px) {
+  .catalog-rebuild .catalog-hero-meta span:last-child { font-size: 7.5px; letter-spacing: .04em; }
+}
