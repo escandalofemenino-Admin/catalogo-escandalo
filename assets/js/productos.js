@@ -11,11 +11,13 @@ window.PRODUCTOS_ESCANDALO = [
   ],
   "precio": 84900,
   "tallaUnica": true,
-  "foto1": null,
-  "foto2": null,
-  "alt": "Vestido Kiara negro de manga larga con espalda abierta",
+  "foto1": "assets/img/products/esc-33-01",
+  "foto2": "assets/img/products/esc-33-portada-rosa",
+  "alt": "Modelo Escándalo con vestido Kiara negro de manga larga, franjas blancas y espalda abierta",
   "etiqueta": "",
-  "activo": false
+  "activo": true,
+  "foto3": "assets/img/products/esc-33-03-textura",
+  "portada": "assets/img/products/esc-33-portada-rosa"
 },
 {
   "codigo": "ESC-31",
