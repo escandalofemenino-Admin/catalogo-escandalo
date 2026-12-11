@@ -96,8 +96,8 @@
       `• Precio unitario: ${money(product.precio)}\n` +
       `• Subtotal: ${money(subtotal)}\n` +
       (discount ? `• Descuento Dúo (10%): −${money(discount)}\n` : "") +
-      `• Total estimado: ${total}\n• Envío no incluido; se confirma por WhatsApp.\n\n` +
-      `¿Está disponible? También quisiera confirmar el envío a mi ciudad y las formas de pago.`;
+      `• Total estimado: ${total}\n• Domicilio gratis en Medellín (otras ciudades: envío por confirmar).\n\n` +
+      `¿Está disponible? Te confirmo mi ciudad y quisiera saber las formas de pago.`;
   }
 
   function safeGet(key, fallback = null) {
@@ -339,7 +339,7 @@
   function duoMessage() {
     const { products, subtotal, discount, total } = duoTotals();
     const lines = products.map((product, i) => `• ${product.nombre} (${product.codigo}) · Talla ${duo.items[i].talla} · Cantidad: ${duo.items[i].cantidad} · ${money(product.precio)} c/u · ${money(product.precio * duo.items[i].cantidad)}`).join("\n");
-    return `Hola, Escándalo 💋 Quiero pedir:\n\n${lines}\n\nSubtotal: ${money(subtotal)}${discount ? `\nDescuento Dúo (${Math.round(CONFIG.duoDiscount * 100)}%): −${money(discount)}` : ""}\nTotal estimado: ${money(total)}\nEnvío no incluido; se confirma por WhatsApp.\n\n¿Están disponibles? Quisiera confirmar envío y formas de pago.`;
+    return `Hola, Escándalo 💋 Quiero pedir:\n\n${lines}\n\nSubtotal: ${money(subtotal)}${discount ? `\nDescuento Dúo (${Math.round(CONFIG.duoDiscount * 100)}%): −${money(discount)}` : ""}\nTotal estimado: ${money(total)}\nDomicilio gratis en Medellín (otras ciudades: envío por confirmar).\n\n¿Están disponibles? Te confirmo mi ciudad y quisiera saber las formas de pago.`;
   }
 
   function renderDuo() {
@@ -381,7 +381,7 @@
     bar.hidden = false;
     document.body.classList.add("has-duo");
     const chips = products.map((product, i) => `<div class="duo-chip"><span>${product.nombre}<small>Talla ${duo.items[i].talla} · ${money(product.precio)} c/u</small></span><div class="duo-item-controls"><button type="button" data-duo-index="${i}" data-duo-change="-1" aria-label="Restar ${product.nombre}" ${duo.items[i].cantidad === 1 ? "disabled" : ""}>−</button><span>${duo.items[i].cantidad}</span><button type="button" data-duo-index="${i}" data-duo-change="1" aria-label="Sumar ${product.nombre}" ${duo.items[i].cantidad >= MAX_UNITS ? "disabled" : ""}>+</button><button type="button" data-duo-remove="${i}" aria-label="Quitar ${product.nombre}">×</button></div></div>`).join("");
-    bar.innerHTML = `<div class="duo-dock-copy"><strong aria-live="polite">Tu pedido · ${count} ${count === 1 ? "prenda" : "prendas"} · ${money(total)}</strong><small>${discount ? `Subtotal ${money(subtotal)} · Ahorras ${money(discount)} (10%)` : "Agrega otra prenda y activa el 10%"}</small><details class="duo-details" ${expanded ? "open" : ""}><summary>Revisar y editar pedido</summary><div class="duo-chips">${chips}</div></details><small>Envío y disponibilidad se confirman por WhatsApp.</small></div><button class="button button--pink" type="button" data-duo-order>Pedir por WhatsApp <span aria-hidden="true">↗</span></button>`;
+    bar.innerHTML = `<div class="duo-dock-copy"><strong aria-live="polite">Tu pedido · ${count} ${count === 1 ? "prenda" : "prendas"} · ${money(total)}</strong><small>${discount ? `Subtotal ${money(subtotal)} · Ahorras ${money(discount)} (10%)` : "Agrega otra prenda y activa el 10%"}</small><details class="duo-details" ${expanded ? "open" : ""}><summary>Revisar y editar pedido</summary><div class="duo-chips">${chips}</div></details><small>Domicilio gratis en Medellín · disponibilidad por WhatsApp.</small></div><button class="button button--pink" type="button" data-duo-order>Pedir por WhatsApp <span aria-hidden="true">↗</span></button>`;
   }
 
   function findProduct(code) {
@@ -525,7 +525,7 @@
     if (summary) {
       const subtotal = Number(summary.dataset.unitPrice) * next;
       const discount = next >= 2 ? Math.round(subtotal * CONFIG.duoDiscount) : 0;
-      summary.textContent = `Total de este look: ${money(subtotal - discount)}${discount ? ` · Ahorras ${money(discount)} (10%)` : " · 10% desde 2 prendas"}. Envío no incluido.`;
+      summary.textContent = `Total de este look: ${money(subtotal - discount)}${discount ? ` · Ahorras ${money(discount)} (10%)` : " · 10% desde 2 prendas"}. Domicilio gratis en Medellín.`;
     }
   }
 
@@ -556,13 +556,13 @@
           <ul class="dialog-detail-list">
             <li><span>Incluye</span><strong>${product.detalle.split(" · ")[0]}</strong></li>
             ${product.colores?.length ? `<li><span>Colores disponibles</span><strong>${product.colores.join(" · ")}</strong></li>` : ""}
-            <li><span>Entrega</span><strong>Envíos a Colombia</strong></li>
+            <li><span>Entrega</span><strong>Gratis en Medellín · envíos a Colombia</strong></li>
             <li><span>Asesoría</span><strong>Por WhatsApp</strong></li>
           </ul>
           <div class="dialog-purchase-options">
             ${sizePicker(product)}
             ${quantityPicker()}
-            <p class="order-estimate" data-order-estimate data-unit-price="${product.precio}" aria-live="polite">Total de este look: ${money(product.precio)} · 10% desde 2 prendas. Envío no incluido.</p>
+            <p class="order-estimate" data-order-estimate data-unit-price="${product.precio}" aria-live="polite">Total de este look: ${money(product.precio)} · 10% desde 2 prendas. Domicilio gratis en Medellín.</p>
           </div>
           <div class="dialog-actions">
             <button class="button button--wine button--wide order-button order-button--dialog" type="button" data-dialog-buy>
