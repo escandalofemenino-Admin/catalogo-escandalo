@@ -3201,3 +3201,56 @@ body.has-duo .floating-whatsapp, body.has-duo [data-whatsapp="button"] { bottom:
   .catalog-rebuild .vibra-cta-text small { font-size: 9px; }
   .catalog-rebuild .vibra-cta-badge { width: 44px; height: 44px; font-size: 12px; }
 }
+
+
+/* v4.4 · Domicilio gratis en Medellín en cada producto */
+.catalog-rebuild .free-ship-badge {
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+  z-index: 4;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  max-width: calc(100% - 58px);
+  padding: 6px 10px 6px 8px;
+  border-radius: 999px;
+  color: #fff;
+  background: var(--esc-wine);
+  box-shadow: 0 4px 14px rgba(65, 9, 28, .35);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .04em;
+  line-height: 1.1;
+  text-transform: uppercase;
+  pointer-events: none;
+}
+.catalog-rebuild .free-ship-badge svg { flex: none; width: 16px; height: 16px; color: var(--esc-pink); }
+.catalog-rebuild .free-ship-badge b { color: var(--esc-pink); font-weight: 800; }
+.catalog-rebuild .free-ship-line {
+  margin: -2px 0 0;
+  color: var(--esc-wine);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .02em;
+}
+.catalog-rebuild .free-ship-line::before { content: "✓ "; color: var(--esc-pink); }
+.catalog-rebuild .dialog-free-ship {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 10px 0 14px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  color: var(--esc-wine);
+  background: var(--esc-pink-soft);
+  font-size: 13px;
+  line-height: 1.35;
+}
+.catalog-rebuild .dialog-free-ship svg { flex: none; width: 30px; height: 30px; padding: 6px; border-radius: 50%; color: #fff; background: var(--esc-wine); }
+.catalog-rebuild .dialog-free-ship strong { display: block; font-size: 14px; text-transform: uppercase; letter-spacing: .04em; }
+@media (max-width: 640px) {
+  .catalog-rebuild .free-ship-badge { left: 6px; bottom: 6px; gap: 4px; padding: 5px 8px 5px 6px; font-size: 8px; letter-spacing: .02em; max-width: calc(100% - 44px); }
+  .catalog-rebuild .free-ship-badge svg { width: 13px; height: 13px; }
+  .catalog-rebuild .free-ship-line { font-size: 10px; }
+}
