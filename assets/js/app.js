@@ -20,7 +20,7 @@
   const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
   const source = new URLSearchParams(window.location.search).get("utm_source") || "directo";
   const campaign = new URLSearchParams(window.location.search).get("utm_campaign") || "";
-  const lineOrder = { pantalon: 0, athleisure: 1, vestidos: 2, sueltas: 3, sexys: 4, swim: 5 };
+  const lineOrder = { sexys: 0, sueltas: 1, vestidos: 2, athleisure: 3, pantalon: 4, swim: 5 };
   const productos = (window.PRODUCTOS_ESCANDALO || [])
     .filter((product) => product.activo)
     .sort((a, b) => (lineOrder[a.linea] ?? 9) - (lineOrder[b.linea] ?? 9) || (a.precio ?? Infinity) - (b.precio ?? Infinity) || a.nombre.localeCompare(b.nombre, "es"));
