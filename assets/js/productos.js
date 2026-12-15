@@ -1,5 +1,48 @@
 window.PRODUCTOS_ESCANDALO = [
 {
+  "codigo": "ESC-34",
+  "nombre": "Vestido Layla",
+  "linea": "vestidos",
+  "lineaNombre": "Vestidos",
+  "detalle": "Vestido corto con escote drapeado",
+  "descripcion": "Vestido corto de manga larga en tela destellante, con escote profundo drapeado y fruncido a los lados que marca la silueta. Talla única.",
+  "colores": [
+    "Negro",
+    "Chocolate",
+    "Blanco",
+    "Rojo"
+  ],
+  "precio": 94900,
+  "tallaUnica": true,
+  "foto1": null,
+  "foto2": null,
+  "alt": "Vestido Layla corto de manga larga con escote drapeado",
+  "etiqueta": "",
+  "activo": false
+},
+{
+  "codigo": "ESC-35",
+  "nombre": "Set Marlly",
+  "linea": "sexys",
+  "lineaNombre": "Lencería",
+  "detalle": "Top con capa y falda corta",
+  "descripcion": "Set de top crop de cuello alto con capa en mallatex y espalda abierta con amarres, y falda corta ajustada en polilicra. Talla única.",
+  "colores": [
+    "Amarillo",
+    "Negro",
+    "Rojo",
+    "Blanco",
+    "Chocolate"
+  ],
+  "precio": 94900,
+  "tallaUnica": true,
+  "foto1": null,
+  "foto2": null,
+  "alt": "Set Marlly de top con capa y falda corta",
+  "etiqueta": "",
+  "activo": false
+},
+{
   "codigo": "ESC-33",
   "nombre": "Vestido Kiara",
   "linea": "vestidos",
