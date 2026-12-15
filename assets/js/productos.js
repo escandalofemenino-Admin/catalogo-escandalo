@@ -421,7 +421,7 @@ window.PRODUCTOS_ESCANDALO = [
     "lineaNombre": "Sport Escándalo",
     "detalle": "Busito de manga larga + pantalón con elásticos.",
     "descripcion": "Busito crop negro de manga larga y escote amplio con pantalón de tiro alto y pierna recta amplia. Bandas elásticas ALO con ribetes blancos.",
-    "precio": 123900,
+    "precio": 119900,
     "tallaUnica": true,
     "tallaNota": "S/M",
     "colores": [
