@@ -14,11 +14,13 @@ window.PRODUCTOS_ESCANDALO = [
   ],
   "precio": 94900,
   "tallaUnica": true,
-  "foto1": null,
-  "foto2": null,
+  "foto1": "assets/img/products/esc-34-01",
+  "foto2": "assets/img/products/esc-34-portada-rosa",
+  "portada": "assets/img/products/esc-34-portada-rosa",
+  "foto3": "assets/img/products/esc-34-03-textura",
   "alt": "Vestido Layla corto de manga larga con escote drapeado",
   "etiqueta": "",
-  "activo": false
+  "activo": true
 },
 {
   "codigo": "ESC-35",
@@ -36,11 +38,13 @@ window.PRODUCTOS_ESCANDALO = [
   ],
   "precio": 94900,
   "tallaUnica": true,
-  "foto1": null,
-  "foto2": null,
+  "foto1": "assets/img/products/esc-35-01",
+  "foto2": "assets/img/products/esc-35-portada-rosa",
+  "portada": "assets/img/products/esc-35-portada-rosa",
+  "foto3": "assets/img/products/esc-35-03-textura",
   "alt": "Set Marlly de top con capa y falda corta",
   "etiqueta": "",
-  "activo": false
+  "activo": true
 },
 {
   "codigo": "ESC-33",
